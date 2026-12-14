@@ -1,1 +1,1 @@
-# _Queryfy.ai
+# Querify-ai
